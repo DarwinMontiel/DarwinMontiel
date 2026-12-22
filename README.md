@@ -37,8 +37,8 @@ de cartera** (Colombia, Chile y Perú). Certificado en **Blue Prism** y **Roboco
   mensajes muertos. Si un bot no está seguro de un dato, lo dice en vez de inventarlo.
 - **Observabilidad desde el inicio.** Latidos, colas y alertas con escalamiento: un bot caído se nota
   en minutos, no al otro día.
-- **Calidad automatizada.** Pruebas, tipos estrictos, lint e integración continua en cada repositorio,
-  con Dependabot y detección de secretos.
+- **Calidad automatizada.** Pruebas, tipos estrictos, lint e integración continua en los proyectos,
+  más Dependabot y detección de secretos en la mayoría.
 - **Decisiones a la vista.** Cada proyecto documenta su arquitectura y sus decisiones (ADR), cómo
   ejecutarlo, probarlo y desplegarlo.
 
@@ -57,7 +57,7 @@ lee lo que los demás no pueden, el faro guía a los gestores y el radar mide lo
 | 🏃 [**relevo-llm**](https://github.com/DarwinMontiel/relevo-llm) | Una interfaz para un LLM local y uno en la nube, con streaming, reintentos y respaldo automático | Python · httpx · Ollama · Groq |
 | 📊 [**control-valor-ganado**](https://github.com/DarwinMontiel/control-valor-ganado) | Control de proyectos con Valor Ganado (EVM): CPI, SPI, EAC y alertas con semáforo; los casos borde devuelven `null` explicado, nunca un 0 inventado; Swagger y Docker Compose | Python · FastAPI · PostgreSQL · React · TypeScript |
 | 🤖 [**taller-de-robots**](https://github.com/DarwinMontiel/taller-de-robots) | Bot de la certificación Robocorp: Page Object, reintentos, recibos PDF y reporte de turno | Python · Robocorp |
-| ✈️ [**tu-amigo-viajero**](https://github.com/DarwinMontiel/tu-amigo-viajero) · [sitio](https://darwinmontiel.github.io/tu-amigo-viajero/) | Comparador de viajes gratuito para la comunidad: los 3 más baratos de cada plataforma (Google Flights, Aviasales, Booking, Expedia, Agoda, Airbnb…) en vuelos, hoteles y paquetes, ordenados solo por precio, con consejo de cuándo comprar, total real con impuestos, asistente de IA gratuita, API en Cloudflare Workers con caché y cuotas, modo demo, WCAG AA y e2e con axe. Nació como proyecto académico en equipo (2022) | TypeScript · React · Hono · Cloudflare Workers · IA |
+| ✈️ [**tu-amigo-viajero**](https://github.com/DarwinMontiel/tu-amigo-viajero) · [sitio](https://darwinmontiel.github.io/tu-amigo-viajero/) | Comparador de viajes gratuito para la comunidad: los 3 más baratos de cada plataforma (Google Flights, Booking, Expedia, Agoda, Airbnb…) en vuelos, hoteles y paquetes, ordenados solo por precio, con consejo de cuándo comprar, total real con impuestos, asistente de IA gratuita, API en Cloudflare Workers con caché y cuotas, modo demo, WCAG AA y e2e con axe. Nació como proyecto académico en equipo (2022) | TypeScript · React · Hono · Cloudflare Workers · IA |
 
 ### Cómo se conectan
 
