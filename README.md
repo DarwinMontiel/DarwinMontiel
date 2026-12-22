@@ -54,9 +54,9 @@ lee lo que los demás no pueden, el faro guía a los gestores y el radar mide lo
 | 👁️ [**vigia-ocr**](https://github.com/DarwinMontiel/vigia-ocr) · [demo](https://darwinmontiel.github.io/vigia-ocr/) | Bot Selenium que lee estados en imagen con varios motores OCR y votación, guarda en SQL Server y mide su propio acierto; arquitectura hexagonal | Python · Selenium · OCR · SQL Server · pytest |
 | 📈 [**radar-cartera**](https://github.com/DarwinMontiel/radar-cartera) · [tablero](https://darwinmontiel.github.io/radar-cartera/) | ETL con 29 reglas de calidad de datos, modelo estrella y KPIs (PAR30, roll rates, promesas) en Power BI/DAX y Excel; pandas y SQL verificados entre sí | Python · pandas · PostgreSQL · Power BI |
 | 🏮 [**faro-cobranza**](https://github.com/DarwinMontiel/faro-cobranza) | CRM de cobranza: bandeja por mora, promesas, acuerdos con cuotas en días hábiles (festivos de Colombia) y API REST idempotente para bots | Ruby on Rails 8 · Hotwire · PostgreSQL |
-| 🌉 [**puente-llm**](https://github.com/DarwinMontiel/puente-llm) | Una interfaz para un LLM local y uno en la nube, con streaming, reintentos y respaldo automático | Python · httpx · Ollama · Groq |
+| 🏃 [**relevo-llm**](https://github.com/DarwinMontiel/relevo-llm) | Una interfaz para un LLM local y uno en la nube, con streaming, reintentos y respaldo automático | Python · httpx · Ollama · Groq |
 | 📊 [**control-valor-ganado**](https://github.com/DarwinMontiel/control-valor-ganado) | Control de proyectos con Valor Ganado (EVM): CPI, SPI, EAC y alertas con semáforo; los casos borde devuelven `null` explicado, nunca un 0 inventado; Swagger y Docker Compose | Python · FastAPI · PostgreSQL · React · TypeScript |
-| 🤖 [**robot-pedidos-robocorp**](https://github.com/DarwinMontiel/robot-pedidos-robocorp) | Bot de la certificación Robocorp: Page Object, reintentos, recibos PDF y reporte de turno | Python · Robocorp |
+| 🤖 [**taller-de-robots**](https://github.com/DarwinMontiel/taller-de-robots) | Bot de la certificación Robocorp: Page Object, reintentos, recibos PDF y reporte de turno | Python · Robocorp |
 | ✈️ [**tu-amigo-viajero**](https://github.com/DarwinMontiel/tu-amigo-viajero) · [sitio](https://darwinmontiel.github.io/tu-amigo-viajero/) | Comparador de viajes gratuito para la comunidad: los 3 más baratos de cada plataforma (Google Flights, Aviasales, Booking, Expedia, Agoda, Airbnb…) en vuelos, hoteles y paquetes, ordenados solo por precio, con consejo de cuándo comprar, total real con impuestos, asistente de IA gratuita, API en Cloudflare Workers con caché y cuotas, modo demo, WCAG AA y e2e con axe. Nació como proyecto académico en equipo (2022) | TypeScript · React · Hono · Cloudflare Workers · IA |
 
 ### Cómo se conectan
@@ -70,7 +70,7 @@ flowchart LR
     VIG -. latidos .-> TOR
     CRM -- exportes --> RAD["📈 radar-cartera<br/>ETL + KPIs"]
     RAD -- priorización --> COL
-    LLM["🌉 puente-llm"] -. clasificar respuestas .-> CRM
+    LLM["🏃 relevo-llm"] -. clasificar respuestas .-> CRM
 ```
 
 ## Tecnologías
